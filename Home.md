@@ -13,11 +13,15 @@ Here is my text for heading 1.
 
 Below is the picture which is an example of how to add picture and how to resize it.
 
-<img src="https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg" alt="Resized Image" width="300"/>
-
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+<img src="https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg" alt="Resized Image" width="300"/>
 
+
+
+![image](https://github.com/shreyamalishe1995/shreyamalishe/blob/main/pexels-ashuphotography-1406506.jpg)
+
+<img src="https://github.com/shreyamalishe1995/shreyamalishe/blob/main/pexels-ashuphotography-1406506.jpg" alt="Resized Image" width="300"/>
 
 ### Heading 3
 
