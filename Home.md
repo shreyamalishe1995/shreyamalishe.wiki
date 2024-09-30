@@ -12,7 +12,7 @@ Here is my text for heading 1.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-![](pexels-ashuphotography-1406506 (1).jpg)
+![image](pexels-ashuphotography-1406506.jpg)
 
 
 ### Heading 3
