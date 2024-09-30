@@ -5,6 +5,7 @@ Here is my text for heading 1.
 
 | col1 | col2 | col3 |
 --- | --- | ---
+| col1 text1 | col2 text 2| col3 text3 |
 | col1 text | col2 text | col3 text |
 
 ## Heading 2
