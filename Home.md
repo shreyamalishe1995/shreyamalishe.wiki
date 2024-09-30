@@ -12,7 +12,8 @@ Here is my text for heading 1.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-![image](pexels-ashuphotography-1406506.jpg)
+![image](https://github.com/shreyamalishe1995/shreyamalishe/blob/main/pexels-ashuphotography-1406506.jpg)
+
 
 
 ### Heading 3
