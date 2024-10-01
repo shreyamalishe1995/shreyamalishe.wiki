@@ -8,6 +8,7 @@
 
 
 Welcome to the shreyamalishe wiki!
+
 Here is my text for heading 1.
 
 | col1 | col2 | col3 |
