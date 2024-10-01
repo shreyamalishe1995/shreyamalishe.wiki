@@ -38,7 +38,8 @@ Below is the picture which is an example of how to add picture and how to resize
 #### Heading 4
 
 Below is the example of a you tube link and the thumbnail image of that video.
-Copy only the part which is after v= and before & to see the results.
+
+Copy only the part which is after v= and before &  and paste it after /vi/ to see the results.
 
 
 <div align="left">
