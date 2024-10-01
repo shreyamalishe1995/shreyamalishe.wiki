@@ -2,11 +2,12 @@
 
 1. [My topic title which redirects to heading 1](#Heading-1)
 2. [My topic title which redirects to heading 2](#Heading-2)
-3. [My topic title which redirects to heading 3](#Heading-3)
+3. [My topic subtitle which redirects to heading 3](#hellooo)
 
 # Heading 1
 
 
+Welcome to the shreyamalishe wiki!
 Here is my text for heading 1.
 
 | col1 | col2 | col3 |
@@ -31,7 +32,7 @@ Below is the picture which is an example of how to add picture and how to resize
 
 ### Heading 3
 
-Hellooo.......
+#### Hellooo.......
 
 
 #### Heading 4
@@ -43,7 +44,6 @@ Hellooo.......
 
 
 
-Welcome to the shreyamalishe wiki!
 
 
 
